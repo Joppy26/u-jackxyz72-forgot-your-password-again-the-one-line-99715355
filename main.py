@@ -1,3 +1,5 @@
+"""Write the one-line forgotten-password excuse to entry.txt."""
+
 import os
 from pathlib import Path
 
